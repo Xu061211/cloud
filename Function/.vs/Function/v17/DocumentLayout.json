@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\Function\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93024E38-B192-45D0-B76C-A250DE541AAD}|Function.vcxproj|D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\Function\\f1.1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{93024E38-B192-45D0-B76C-A250DE541AAD}|Function.vcxproj|solutionrelative:f1.1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "f1.1.cpp",
+              "DocumentMoniker": "D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\Function\\f1.1.cpp",
+              "RelativeDocumentMoniker": "f1.1.cpp",
+              "ToolTip": "D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\Function\\f1.1.cpp",
+              "RelativeToolTip": "f1.1.cpp",
+              "ViewState": "AgIAABgAAAAAAAAAAAAiwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-12-24T05:38:35.823Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
