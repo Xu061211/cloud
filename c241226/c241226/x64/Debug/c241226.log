@@ -1,0 +1,2 @@
+﻿c241226.c(5,6): warning : unused variable 'arr' [-Wunused-variable]
+  c241226.vcxproj -> D:\代码专区\code-cloud\c241226\x64\Debug\c241226.exe
