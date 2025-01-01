@@ -1,0 +1,5 @@
+﻿test.c(30,5): warning : 'scanf' is deprecated: This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details. [-Wdeprecated-declarations]
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\stdio.h(1275,20): message : 'scanf' has been explicitly marked deprecated here
+D:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vcruntime.h(356,55): message : expanded from macro '_CRT_INSECURE_DEPRECATE'
+D:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vcruntime.h(346,47): message : expanded from macro '_CRT_DEPRECATE_TEXT'
+  250101.vcxproj -> D:\代码专区\code-cloud\250101\x64\Debug\250101.exe
