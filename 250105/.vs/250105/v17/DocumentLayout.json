@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\250105\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A75500CD-93B0-476B-AC07-670B4A818B13}|250105.vcxproj|D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\250105\\\u6E90.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A75500CD-93B0-476B-AC07-670B4A818B13}|250105.vcxproj|solutionrelative:\u6E90.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u6E90.c",
+              "DocumentMoniker": "D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\250105\\\u6E90.c",
+              "RelativeDocumentMoniker": "\u6E90.c",
+              "ToolTip": "D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\250105\\\u6E90.c",
+              "RelativeToolTip": "\u6E90.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-01-05T11:11:16.864Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
