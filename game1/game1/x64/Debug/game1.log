@@ -1,0 +1,17 @@
+﻿game.c(18,11): warning : illegal character encoding in string literal [-Winvalid-source-encoding]
+game.c(19,3): warning : 'scanf' is deprecated: This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details. [-Wdeprecated-declarations]
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\stdio.h(1275,20): message : 'scanf' has been explicitly marked deprecated here
+D:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vcruntime.h(356,55): message : expanded from macro '_CRT_INSECURE_DEPRECATE'
+D:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vcruntime.h(346,47): message : expanded from macro '_CRT_DEPRECATE_TEXT'
+game.c(21,12): warning : illegal character encoding in string literal [-Winvalid-source-encoding]
+game.c(23,12): warning : illegal character encoding in string literal [-Winvalid-source-encoding]
+game.c(26,12): warning : illegal character encoding in string literal [-Winvalid-source-encoding]
+game.c(13,6): warning : unused variable 'arr' [-Wunused-variable]
+game.c(40,11): warning : illegal character encoding in string literal [-Winvalid-source-encoding]
+game.c(41,3): warning : 'scanf' is deprecated: This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details. [-Wdeprecated-declarations]
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\stdio.h(1275,20): message : 'scanf' has been explicitly marked deprecated here
+D:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vcruntime.h(356,55): message : expanded from macro '_CRT_INSECURE_DEPRECATE'
+D:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vcruntime.h(346,47): message : expanded from macro '_CRT_DEPRECATE_TEXT'
+game.c(48,12): warning : illegal character encoding in string literal [-Winvalid-source-encoding]
+game.c(51,14): warning : illegal character encoding in string literal [-Winvalid-source-encoding]
+  game1.vcxproj -> D:\代码专区\code-cloud\game1\x64\Debug\game1.exe
