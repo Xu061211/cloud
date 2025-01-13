@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\STRUCT_SeqList\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{861B2E7C-B7BA-4A8C-AED7-A7D2C6628B1B}|STRUCT_SeqList.vcxproj|D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\STRUCT_SeqList\\SeqList.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{861B2E7C-B7BA-4A8C-AED7-A7D2C6628B1B}|STRUCT_SeqList.vcxproj|solutionrelative:SeqList.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{861B2E7C-B7BA-4A8C-AED7-A7D2C6628B1B}|STRUCT_SeqList.vcxproj|D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\STRUCT_SeqList\\Text.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{861B2E7C-B7BA-4A8C-AED7-A7D2C6628B1B}|STRUCT_SeqList.vcxproj|solutionrelative:Text.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{861B2E7C-B7BA-4A8C-AED7-A7D2C6628B1B}|STRUCT_SeqList.vcxproj|D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\STRUCT_SeqList\\SeqList.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{861B2E7C-B7BA-4A8C-AED7-A7D2C6628B1B}|STRUCT_SeqList.vcxproj|solutionrelative:SeqList.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SeqList.h",
+              "DocumentMoniker": "D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\STRUCT_SeqList\\SeqList.h",
+              "RelativeDocumentMoniker": "SeqList.h",
+              "ToolTip": "D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\STRUCT_SeqList\\SeqList.h",
+              "RelativeToolTip": "SeqList.h",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-01-12T11:37:15.489Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Text.c",
+              "DocumentMoniker": "D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\STRUCT_SeqList\\Text.c",
+              "RelativeDocumentMoniker": "Text.c",
+              "ToolTip": "D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\STRUCT_SeqList\\Text.c",
+              "RelativeToolTip": "Text.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-01-12T11:36:01.497Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SeqList.c",
+              "DocumentMoniker": "D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\STRUCT_SeqList\\SeqList.c",
+              "RelativeDocumentMoniker": "SeqList.c",
+              "ToolTip": "D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\STRUCT_SeqList\\SeqList.c*",
+              "RelativeToolTip": "SeqList.c*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-01-12T11:35:39.581Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
