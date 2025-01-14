@@ -1,0 +1,2 @@
+﻿Test.c(1,9): warning : non-portable path to file '"SList.h"'; specified path differs in case from file name on disk [-Wnonportable-include-path]
+  STRUCT_SLT.vcxproj -> D:\代码专区\code-cloud\STRUCT_SLT\x64\Debug\STRUCT_SLT.exe
