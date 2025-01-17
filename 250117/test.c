@@ -1,7 +1,7 @@
 //使用指针打印数组内容
 //写一个函数打印arr数组的内容，不使用数组下标，使用指针。
 
-//arr是一个整形一维数组。
+//carr是一个整形一维数组。
 #include<stdio.h>
 void print(int* a, int sz)
 {
