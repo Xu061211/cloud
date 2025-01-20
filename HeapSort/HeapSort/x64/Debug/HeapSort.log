@@ -1,3 +1,1 @@
-﻿  Heap.c
-D:\代码专区\code-cloud\HeapSort\Heap.c(32,20): warning C4047: “=”:“HPDataType”与“HPDataType *”的间接级别不同
-  HeapSort.vcxproj -> D:\代码专区\code-cloud\HeapSort\x64\Debug\HeapSort.exe
+﻿Heap.c(32,20): error : incompatible pointer to integer conversion assigning to 'HPDataType' (aka 'int') from 'HPDataType *' (aka 'int *'); dereference with * [-Wint-conversion]
