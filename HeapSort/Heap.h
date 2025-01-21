@@ -14,9 +14,10 @@ typedef struct
 
 void HeapInit(HP* php);
 void HeapDestroy(HP* php);
-void HeapPush(HP* php, HPDataType* x);
+void HeapPush(HP* php, HPDataType x);
 void HeapPop(HP* php);
 void AdjustUp(HPDataType* a,int child);
 void AdjustDown(HPDataType* a, int n, int parent);
 HPDataType HeapTop(HP* php);
 bool HeapEmpty(HP* php);
+void Swap(HPDataType* p1, HPDataType* p2);//要声明，否则Test.c中无法使用该函数
