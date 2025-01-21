@@ -19,7 +19,7 @@ void HeapDestroy(HP* php)
 	free(php->a);
 	php->a = NULL;
 }
-void HeapPush(HP* php, HPDataType x) //这里应该时HPDataType x 不是指针类型的哦
+void HeapPush(HP* php, HPDataType x) 
 {
 	assert(php);
 	if (php->size == php->capacity)
