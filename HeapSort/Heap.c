@@ -19,7 +19,7 @@ void HeapDestroy(HP* php)
 	free(php->a);
 	php->a = NULL;
 }
-void HeapPush(HP* php, HPDataType x)
+void HeapPush(HP* php, HPDataType* x)
 {
 	assert(php);
 	if (php->size == php->capacity)

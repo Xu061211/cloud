@@ -1,3 +1,4 @@
+#define _CRT_SECURE_NO_WARNINGS
 #include"Heap.h"
 void HeapSort(int* a, int n)
 {
@@ -24,6 +25,8 @@ void HeapSort(int* a, int n)
 }
 int main()
 {
+	int f;
+	scanf("%d",&f);
 	int a[10] = { 1,8,56,89,12,5,3,4,21,10 };
 	HeapSort(a, 10);
 	return 0;
