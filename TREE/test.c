@@ -1,14 +1,4 @@
-#include<stdio.h>
-#include<stdlib.h>
-#include<assert.h>
-
-typedef int BTDataType;
-typedef struct BinaryTeeNode
-{
-	BTDataType data;
-	struct BinaryTeeNode* left;
-	struct BinaryTeeNode* right;
-}BTNode;
+#include"Queue.h"
 
 BTNode* BuyNode(BTDataType x)
 {
@@ -30,8 +20,8 @@ BTNode* CreatTree()
 	node1->left = node2;
 	node1->right = node4;
 	node2->left = node3;
-	node4->left = node5;
-	node4->right = node6;
+	node2->right = node5;
+	node4->left = node6;
 	return node1;
 
 }
@@ -108,24 +98,137 @@ int TreeKLevel(BTNode* root, int k)//找二叉树第k层的节点个数
 	int rightk = TreeKLevel(root->right, k - 1);
 	return leftk + rightk;
 }
+
+BTNode* TreeFind(BTNode* root,BTDataType x)
+{
+	//递归查找
+	if (root == NULL)
+		return NULL;
+	if (root->data == x)
+		return root;
+
+	return 	TreeFind(root->left, x) == NULL ? TreeFind(root->right, x) : TreeFind(root->left, x);
+}
+
+void TreeDestroy(BTNode* root)
+{
+	//用后序遍历
+	if (root == NULL)
+	{
+		return;
+	}
+	TreeDestroy(root->left);
+	TreeDestroy(root->right);
+	free(root);
+}
+//前序遍历
+void PreOrderSort(BTNode* root,BTDataType * a,int* i)
+{
+	if (root == NULL)
+	{
+		return;
+	}
+	a[(*i)++] = root->data;
+	PreOrderSort(root->left, a, i);
+	PreOrderSort(root->right, a, i);
+	
+}
+
+//这里没想出来，看老师的代码后再自己写
+void TreeLevelOrder(BTNode* root)//层序遍历用队列实现
+{
+	//这里要创建Queue的结构体变量
+	Queue q;
+	QueueInit(&q);
+	if (root)//只要不是空就插入
+		QueuePush(&q, root);
+	while (!QueueEmpty(&q))//只要不为空就pop出来
+	{
+		BTNode* front = QueueFront(&q);//front=front->left刷新front循环才会正常结束
+		QueuePop(&q);
+		printf("%d ", front->data);
+		//在插入左孩子和右孩子
+		if (front->left)
+			QueuePush(&q, front->left);//QueuePush(&q,root->left) 这里root不会变，导致死循环
+		if (front->right)
+			QueuePush(&q, front->right);
+	}
+	QueueDestroy(&q);
+}
+bool TreeIsPerfect(BTNode* root)
+{
+	Queue q;
+	QueueInit(&q);
+	if (root)
+		QueuePush(&q, root);
+	while (!QueueEmpty(&q))
+	{
+		BTNode* front = QueueFront(&q);
+		QueuePop(&q);
+		if (front == NULL)
+			break;
+		else
+		{
+			QueuePush(&q,front->left);
+			QueuePush(&q,front->right);
+		}
+	}
+	while (!QueueEmpty(&q))
+	{
+		BTNode* front = QueueFront(&q);
+		QueuePop(&q);
+		if (front != NULL)
+		{
+			QueueDestroy(&q);
+			return false;
+		}
+			
+	}
+	QueueDestroy(&q);
+	return true;
+	
+}
 int main()
 {
 	BTNode* node = CreatTree();
-	//前根排序 //前序遍历
+	//前根排序 
 	PreOrder(node);
 	printf("\n");
-	//中根排序 //中序遍历
+	//中根排序 
 	InOrder(node);
 	printf("\n");
-	//后根排序 //后序遍历
+	//后根排序 
 	PostOrder(node);
 	printf("\n");
+	//树的大小
 	int size=TreeSize(node);
 	printf("TreeSize:%d\n", size);
+	//树的高度
 	int heigh = TreeHigh(node);
 	printf("TreeHigh:%d\n", heigh);
-	int k = 2;
+	//树第k层的节点个数
+	int k =3;
 	int klevel = TreeKLevel(node,k);
 	printf("TreeKLevel:%d\n", klevel);
+	//找到树内容对应的节点
+	int x = 3;
+	BTNode* find = TreeFind(node,x);
+	printf("TreeFind:%d\n", find->data);
+	//层序遍历
+	TreeLevelOrder(node);
+	printf("\n");
+    //前序遍历
+	BTDataType a[TreeSize(node)];
+	int i = 0;
+	PreOrderSort(node, a, &i);
+	//判断是不是完全二叉树
+	if (TreeIsPerfect(node))
+	{
+		printf("true\n");
+	}
+	else
+		printf("false\n");
+	//二叉树销毁
+	TreeDestroy(node);
 	return 0;
 }
