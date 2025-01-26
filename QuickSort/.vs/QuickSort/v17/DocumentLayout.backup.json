@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\QuickSort\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0010E208-6099-4351-97AD-94697E86C280}|QuickSort.vcxproj|D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\QuickSort\\sort.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0010E208-6099-4351-97AD-94697E86C280}|QuickSort.vcxproj|solutionrelative:sort.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "sort.c",
+              "DocumentMoniker": "D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\QuickSort\\sort.c",
+              "RelativeDocumentMoniker": "sort.c",
+              "ToolTip": "D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\QuickSort\\sort.c",
+              "RelativeToolTip": "sort.c",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAuwMAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-01-26T04:06:36.226Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
