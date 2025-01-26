@@ -9,7 +9,7 @@ void Swap(int* a, int* b)
 }
 void Print(int* a)
 {
-	for (int i = 0;i < 10;i++)
+	for (int i = 0;i < 11;i++)
 	{
 		printf("%d ", a[i]);
 	}
@@ -72,7 +72,7 @@ void QuickSort2(int* a, int left, int right)
 	QuickSort1(a, hole+ 1, end);
 }
 
-void QuickSort3(int* a, int left, int right)
+void QuickSort3(int* a, int left, int right)//双指针法
 {
 	if (left >= right)
 		return;
@@ -176,18 +176,75 @@ void QuickSort5(int* a, int left, int right)
 	QuickSort1(a, begin, keyi - 1);
 	QuickSort1(a, keyi + 1, end);
 }
+
+void InsertSort(int* a, int n)
+{
+	for (int i = 0;i < n-1;i++)
+	{
+		int end = i;
+		int tmp = a[end+1];
+		while (end >= 0)
+		{
+			if (tmp < a[end])
+			{
+				a[end + 1] = a[end];
+				end--;
+			}
+			else
+				break;
+		}
+		a[end + 1] = tmp;
+	}
+}
+void QuickSort6(int* a, int left, int right)
+{
+	if (left >= right)
+		return;
+	//小区间优化
+	int begin = left;
+	int end = right;
+	int prev = left;
+	int cur = prev + 1;
+	int key = a[left];
+	if ((right - left + 1) > 10)
+	{
+		
+		while (cur < right - left + 1)
+		{
+			if (a[cur] < key)
+			{
+				prev++;
+				Swap(&a[prev], &a[cur]);
+			}
+			cur++;
+		}
+		QuickSort6(a, begin, prev - 1);
+		QuickSort6(a, prev + 1, end);
+	}
+	else
+	{
+		//数组元素小于10的时候用插入排序
+		/*InsertSort(a, right-left+1);*///小区间弄错
+		//传的应该是区间的首地址
+		InsertSort(a + left, right - left + 1);
+	}
+}
 int main()
 {
 	srand(time(0));
 	int a[10] = { 29,15,23,45,10,122,565,89,21,54 };
-	QuickSort1(a, 0, 9);
-	Print(a);
-	QuickSort2(a, 0, 9);//挖坑法
-	Print(a);
-	QuickSort3(a, 0, 9);//双指针法
-	Print(a);
-	QuickSort4(a, 0, 9);//在方法1的基础上用上随机取key
-	Print(a);
-	QuickSort5(a, 0, 9);//在方法1的基础上用三数取中
-	Print(a);
+	int b[11] = { 29,15,23,45,10,122,565,89,21,54,80 };
+	//QuickSort1(a, 0, 9);
+	//Print(a);
+	//QuickSort2(a, 0, 9);//挖坑法
+	//Print(a);
+	//QuickSort3(a, 0, 9);//双指针法
+	//Print(a);
+	//QuickSort4(a, 0, 9);//在方法1的基础上用上随机取key
+	//Print(a);
+	//QuickSort5(a, 0, 9);//在方法1的基础上用三数取中
+	//Print(a);
+	QuickSort6(a, 0, 10);//在方法3的基础上运用区间法
+	Print(a);//Print这里直接默认为11了，使用时要改变一下大小
+	
 }

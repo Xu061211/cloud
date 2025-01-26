@@ -1,4 +1,4 @@
 ﻿  sort.c
-D:\代码专区\code-cloud\QuickSort\sort.c(181,8): warning C4244: “函数”: 从“time_t”转换到“unsigned int”，可能丢失数据
+D:\代码专区\code-cloud\QuickSort\sort.c(234,8): warning C4244: “函数”: 从“time_t”转换到“unsigned int”，可能丢失数据
 D:\代码专区\code-cloud\QuickSort\sort.c(149,1): warning C4715: “FindMid”: 不是所有的控件路径都返回值
   QuickSort.vcxproj -> D:\代码专区\code-cloud\QuickSort\x64\Debug\QuickSort.exe
