@@ -1,0 +1,4 @@
+﻿  Test.c
+D:\代码专区\code-cloud\AnotherQuickSort\Test.c(21,3): warning C4033: “PartSort”必须返回值
+D:\代码专区\code-cloud\AnotherQuickSort\Test.c(41,1): warning C4715: “PartSort”: 不是所有的控件路径都返回值
+  AnotherQuickSort.vcxproj -> D:\代码专区\code-cloud\AnotherQuickSort\x64\Debug\AnotherQuickSort.exe
