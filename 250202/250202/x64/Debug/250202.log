@@ -1,0 +1,5 @@
+﻿婧?cpp(26,6): warning : private field '_a1' is not used [-Wunused-private-field]
+婧?cpp(27,6): warning : private field '_a2' is not used [-Wunused-private-field]
+婧?cpp(44,6): warning : private field '_a1' is not used [-Wunused-private-field]
+婧?cpp(45,6): warning : private field '_a2' is not used [-Wunused-private-field]
+  250202.vcxproj -> D:\代码专区\code-cloud\250202\x64\Debug\250202.exe
