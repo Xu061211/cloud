@@ -1,0 +1,4 @@
+﻿婧?cpp(26,9): warning : variable length arrays in C++ are a Clang extension [-Wvla-cxx-extension]
+婧?cpp(26,9): message : read of non-const variable 'n' is not allowed in a constant expression
+婧?cpp(24,9): message : declared here
+  250203.vcxproj -> D:\代码专区\code-cloud\250203\x64\Debug\250203.exe
