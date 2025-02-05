@@ -14,15 +14,14 @@ int main()
 		strx += ret + '0';
 		x /= 10;
 	}
-	//ÄæÖÃ
-	string::reverse_iterator rit = strx.rbegin();
-	 //auto rit = strx.begin();
-	while (rit != strx.rend())
-	{
-		cout << *rit << " ";
-		++rit;
-	}
-	cout <<  endl;
+	////ÄæÖÃ
+	//reverse(strx.begin(),strx.end());
+	//for (auto e : strx)
+	//{
+	//	cout << e << " ";
+
+	//}
+	//cout << endl;
 	//±éÀú
 	cout << strx.size() << endl;
 	for (size_t i = 0;i < strx.size();i++)
@@ -46,6 +45,14 @@ int main()
 		(*it)--;
 		cout << *it << " ";
 			++it;
+	}
+	cout << endl;
+	string::reverse_iterator rit = strx.rbegin();
+	// auto rit = strx.begin();
+	while (rit != strx.rend())
+	{
+		cout << *rit << " ";
+		++rit;
 	}
 	cout << endl;
 	//·¶Î§for
