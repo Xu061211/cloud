@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\PriorityQueue\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{08FB9953-3211-4213-AF08-9127AA7D4C3D}|PriorityQueue.vcxproj|D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\PriorityQueue\\PriorityQueue.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{08FB9953-3211-4213-AF08-9127AA7D4C3D}|PriorityQueue.vcxproj|solutionrelative:PriorityQueue.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PriorityQueue.cpp",
+              "DocumentMoniker": "D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\PriorityQueue\\PriorityQueue.cpp",
+              "RelativeDocumentMoniker": "PriorityQueue.cpp",
+              "ToolTip": "D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\PriorityQueue\\PriorityQueue.cpp*",
+              "RelativeToolTip": "PriorityQueue.cpp*",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAF4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-02-17T07:26:05.286Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
