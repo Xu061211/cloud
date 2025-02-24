@@ -1,0 +1,6 @@
+﻿  源.cpp
+D:\代码专区\code-cloud\20250224\源.cpp(17,18): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+D:\代码专区\code-cloud\20250224\源.cpp(45,17): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+D:\代码专区\code-cloud\20250224\源.cpp(49,41): warning C4244: “+=”: 从“double”转换到“__int64”，可能丢失数据
+D:\代码专区\code-cloud\20250224\源.cpp(63,20): warning C4244: “return”: 从“__int64”转换到“int”，可能丢失数据
+  20250224.vcxproj -> D:\代码专区\code-cloud\20250224\x64\Debug\20250224.exe
