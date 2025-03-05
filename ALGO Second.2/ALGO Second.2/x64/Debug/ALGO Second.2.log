@@ -1,0 +1,4 @@
+﻿  algorithm.cpp
+D:\代码专区\code-cloud\ALGO Second.2\algorithm.cpp(14,19): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+D:\代码专区\code-cloud\ALGO Second.2\algorithm.cpp(15,15): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  ALGO Second.2.vcxproj -> D:\代码专区\code-cloud\ALGO Second.2\x64\Debug\ALGO Second.2.exe
