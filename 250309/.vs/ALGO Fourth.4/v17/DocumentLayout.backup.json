@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\ALGO Fourth.4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{825975BF-2AD7-4219-94C3-57C5267E42B5}|ALGO Fourth.4.vcxproj|D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\ALGO Fourth.4\\algorithm.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{825975BF-2AD7-4219-94C3-57C5267E42B5}|ALGO Fourth.4.vcxproj|solutionrelative:algorithm.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "algorithm.cpp",
+              "DocumentMoniker": "D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\ALGO Fourth.4\\algorithm.cpp",
+              "RelativeDocumentMoniker": "algorithm.cpp",
+              "ToolTip": "D:\\\u4EE3\u7801\u4E13\u533A\\code-cloud\\ALGO Fourth.4\\algorithm.cpp",
+              "RelativeToolTip": "algorithm.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-09T10:58:53.13Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
