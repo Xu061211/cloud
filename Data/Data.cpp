@@ -49,7 +49,7 @@ bool Data::operator!=(Data& d)
 int Data::GetMonthDay(int year,int month)
 {
 	static int ArrMonth[13] = { 0,31,28,31,30,31,30,31,31,30,31,30,31 };
-	if (month == 2 && (year % 4 == 0 && year % 100 != 0) || (year % 400 == 0))
+	if (month == 2 && ((year % 4 == 0 && year % 100 != 0) || (year % 400 == 0)))
 	{
 		return 29;
 	}
@@ -144,6 +144,6 @@ int main()
 	Data d2(d1 - 100);
 	d2.Print();
 	Test();
-
+	cout << d1.GetMonthDay(2000, 1);
 	return 0;
 }
